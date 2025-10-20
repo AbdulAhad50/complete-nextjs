@@ -1,0 +1,146 @@
+1. What is a dynamic segment in Next.js 13?
+A. A segment with a fixed name
+B. A segment that uses a variable name wrapped in square brackets
+C. A segment that is used only in the root folder
+D. A segment with multiple files inside
+Answer: B - A segment that uses a variable name wrapped in square brackets
+
+2. How do you create a dynamic segment folder in Next.js 13?
+A. By wrapping the folder’s name in parentheses
+B. By wrapping the folder’s name in square brackets
+C. By adding a .ts file inside the folder
+D. By naming the folder dynamicFolder
+Answer: B - By wrapping the folder’s name in square brackets
+
+3. When would you use a dynamic segment in a Next.js app?
+A. When you know all segment names in advance
+B. When you need to create routes based on data that is not predefined
+C. Only for homepage routes
+D. Only in API routes
+Answer: B - When you need to create routes based on data that is not predefined
+
+4. Which of the following is a correct example of creating a dynamic route folder?
+A. app/(name)
+B. app/[name]
+C. app/<name>
+D. app/{name}
+Answer: B - app/[name]
+
+5. After creating a dynamic route in Next.js, which command do you use to start the development server?
+A. npm start
+B. npm run dev
+C. yarn build
+D. next run
+Answer: B - npm run dev
+
+6. Where should you edit the homepage content in a Next.js app?
+A. app/homepage.tsx
+B. app/[name]/page.tsx
+C. app/page.tsx
+D. app/index.html
+Answer: C - app/page.tsx
+
+7. Which URL would you visit to see a Next.js project running locally on the default port?
+A. http://localhost:8000
+B. http://localhost:5000
+C. http://localhost:3000
+D. http://127.0.0.1:8080
+Answer: C - http://localhost:3000
+
+8. How do API routes work in Next.js?
+A. They are created in the pages/api directory
+B. They are created in the app/api directory
+C. They are located in components/api
+D. They are only available in the root directory
+Answer: A - They are created in the pages/api directory
+
+9. What is the URL for accessing an API route in Next.js located at pages/api/hello.ts?
+A. http://localhost:3000/hello
+B. http://localhost:3000/api/hello
+C. http://localhost:3000/api
+D. http://localhost:3000/hello/api
+Answer: B - http://localhost:3000/api/hello
+
+10. What is a key benefit of dynamic segments in routing?
+A. They allow for direct mapping of folder hierarchy to URL paths
+B. They allow for flexible routes generated based on data
+C. They make routes static and unchangeable
+D. They improve SEO for static pages
+Answer: B - They allow for flexible routes generated based on data
+
+11. Where can you find more information about Next.js features and API?
+A. Next.js Documentation
+B. React Documentation
+C. Vercel Documentation
+D. MDN Web Docs
+Answer: A - Next.js Documentation
+
+12. What is the recommended platform to deploy a Next.js app?
+A. GitHub Pages
+B. Netlify
+C. Vercel
+D. Firebase
+Answer: C - Vercel
+
+13. Which of the following is NOT a valid command to start the Next.js server?
+A. npm run dev
+B. yarn dev
+C. next start
+D. yarn build
+Answer: D - yarn build
+
+14. What advantage does app/[name] offer compared to app/name in terms of routing?
+A. app/[name] allows dynamic data-based routes, while app/name is static
+B. app/name is for dynamic segments, while app/[name] is for static
+C. There is no difference
+D. app/name requires an API, whereas app/[name] does not
+Answer: A - app/[name] allows dynamic data-based routes, while app/name is static
+
+15. How does a dynamic segment folder differ in naming from a regular folder in Next.js?
+A. A dynamic segment folder is named in camelCase
+B. A dynamic segment folder is wrapped in square brackets
+C. A dynamic segment folder must start with an underscore
+D. A dynamic segment folder requires a .js extension
+Answer: B - A dynamic segment folder is wrapped in square brackets
+
+16. If you visit http://localhost:3000/[name], what kind of data is expected in the [name] segment?
+A. Static values
+B. Predefined values only
+C. Dynamic or variable values
+D. Only numeric values
+Answer: C - Dynamic or variable values
+
+17. In Next.js, where do you modify the content of the root page?
+A. app/index.tsx
+B. app/[name]/index.tsx
+C. app/page.tsx
+D. app/root.tsx
+Answer: C - app/page.tsx
+
+18. When using npm run dev in a Next.js project, what happens if you make changes to app/page.tsx?
+A. The server needs to be restarted
+B. The page auto-updates in the browser
+C. Only static content is updated
+D. A manual refresh is required
+Answer: B - The page auto-updates in the browser
+
+19. Which command would you use if you prefer using Yarn to start the development server in Next.js?
+A. yarn start
+B. yarn dev
+C. yarn run
+D. yarn next
+Answer: B - yarn dev
+
+20. Where should API route files be stored in a Next.js project for the correct URL mapping?
+A. app/api
+B. pages/api
+C. components/api
+D. public/api
+Answer: B - pages/api
+
+21. When using dynamic segments, which folder structure allows you to generate pages for each unique value in the URL?
+A. app/[name]
+B. app/{name}
+C. app/(name)
+D. app/~name
+Answer: A - app/[name]

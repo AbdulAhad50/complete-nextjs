@@ -1,0 +1,107 @@
+1. How are routes defined in Next.js 13?
+A. By using files in the root directory
+B. By using folders to represent nested paths // correct Answer
+C. By using JSON files for each route
+D. By defining routes in the configuration file
+
+Answer: B - By using folders to represent nested paths
+
+2. How does the folder structure in the app directory define a route?
+
+A. Folders follow a hierarchy from root to nested folders, creating segments //correct
+B. Folders can be named anything; they don’t need hierarchy
+C. Only one root folder is used for all routes
+D. Folders are optional for route definition
+
+Answer: A - Folders follow a hierarchy from root to nested folders, creating segments
+
+3. How many segments are there in the app/name/address route, and what are they?
+A. 1 segment - name
+B. 2 segments - name and address
+C. 3 segments - / (Root), name, address
+D. 4 segments - /, name, address, leaf
+Answer: C - 3 segments - / (Root), name, address
+
+4. What is the conventional file name used for the route’s page component in each folder in Next.js 13?
+A. index.tsx
+B. route.tsx
+C. app.tsx
+D. page.tsx //correct
+Answer: D - page.tsx
+
+5. What routing approach does the Next.js 13 router follow?
+A. Client-side routing
+B. Server-centric routing
+C. Hybrid routing
+D. Static routing
+Answer: B - Server-centric routing
+
+6. What type of component is created by default in the app directory in Next.js 13?
+A. Client Components
+B. Server Components
+C. Static Components
+D. Shared Components
+Answer: B - Server Components
+
+7. What are the two primary trends for the future of edge computing?
+A. CDN and Lambda
+B. Cloud and Local Servers
+C. REST API and GraphQL
+D. Static and Dynamic Content
+Answer: A - CDN and Lambda
+
+8. Which command is used to start the Next.js server in a local environment?
+A. npm start
+B. npm run server
+C. npm run dev
+D. next start
+Answer: C - npm run dev
+
+9. What content is displayed when opening http://localhost:3000/name/address?
+A. Root segment content
+B. Address segment content
+C. Home page content
+D. CSS Stylesheet
+Answer: B - Address segment content
+
+10. What is a “leaf segment” in the context of Next.js 13 routing?
+A. The first segment in a route
+B. The last segment in a route
+C. A folder that contains multiple files
+D. A segment without any files
+Answer: B - The last segment in a route
+
+11. Why is server-centric routing introduced in Next.js 13?
+A. To improve client-side loading times
+B. To align with Server Components and server-side data fetching
+C. To replace static site generation
+D. To simplify JavaScript code on the client side
+Answer: B - To align with Server Components and server-side data fetching
+
+12. How does server-centric routing benefit applications with many routes?
+A. It reduces client-side rendering
+B. It eliminates the need for a route map download on the client
+C. It increases JavaScript bundle size
+D. It simplifies server configuration
+Answer: B - It eliminates the need for a route map download on the client
+
+13. What does "colocated components" refer to in Next.js 13?
+A. Components that are reused across all routes
+B. Components placed inside the app directory with their respective route files
+C. Components written in a separate directory outside the app
+D. Components that don’t rely on the server
+Answer: B - Components placed inside the app directory with their respective route files
+
+14. In Next.js 13, which of the following is a primary reason for moving towards edge computing?
+A. Faster local storage
+B. Enhanced CDN and Lambda functionalities
+C. Reduced cost of on-premises servers
+D. Increased dependence on client-side components
+Answer: B - Enhanced CDN and Lambda functionalities
+
+15. What is the advantage of using Server Components in Next.js?
+A. Improved SEO and performance without needing extra work
+B. Reduced need for client-server interactions
+C. Faster rendering of only static components
+D. Smaller file sizes for all component types
+Answer: A - Improved SEO and performance without needing extra work

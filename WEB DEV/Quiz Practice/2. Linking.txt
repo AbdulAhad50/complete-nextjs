@@ -1,0 +1,34 @@
+1. Which component is used in Next.js to navigate between pages?
+A. Route
+B. Redirect
+C. useRouter
+D. Link
+Answer: D - Link
+
+2. Which Hook is used to programmatically change routes in Next.js?
+A. useNavigate
+B. useRouting
+C. useRouter
+D. usePath
+Answer: C - useRouter
+
+3. When should you use the Link component for navigation in Next.js?
+A. Always, unless you need to use useRouter for specific requirements
+B. Only when navigating between pages on the client-side
+C. Never; use useRouter instead
+D. Only for external links
+Answer: A - Always, unless you need to use useRouter for specific requirements
+
+4. What is the purpose of the useRouter Hook in Next.js?
+A. To handle API requests
+B. To programmatically navigate between routes
+C. To manage client-side state
+D. To define page structure
+Answer: B - To programmatically navigate between routes
+
+5. What is the correct command to start the Next.js server in development mode?
+A. next start
+B. npm run dev
+C. npm start
+D. npm dev start
+Answer: B - npm run dev

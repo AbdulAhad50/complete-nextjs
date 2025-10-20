@@ -1,0 +1,90 @@
+1. How can you create a route group in Next.js 13?
+
+A. By adding a special file in the app folder
+B. By wrapping a folder’s name in parentheses
+C. By using the Link component
+D. By creating a new configuration file
+Answer: B - By wrapping a folder’s name in parentheses
+
+2. What is the purpose of a route group in Next.js?
+
+A. To map the folder hierarchy directly to URL paths
+B. To break out of the URL path hierarchy
+C. To handle server-side rendering
+D. To optimize client-side rendering
+Answer: B - To break out of the URL path hierarchy
+
+3. What command is used to start the Next.js development server?
+
+A. npm start
+B. next dev
+C. npm run dev
+D. yarn build
+Answer: C - npm run dev
+
+4. What URL do you use to see the result of a running Next.js project in your browser?
+
+A. http://localhost:8000
+B. http://localhost:3000
+C. http://localhost:5000
+D. http://127.0.0.1:3000
+Answer: B - http://localhost:3000
+
+5. How can you modify the content of the homepage in a Next.js project?
+
+A. By editing pages/index.js
+B. By modifying app/page.tsx
+C. By editing index.html in the public folder
+D. By editing components/home.tsx
+Answer: B - By modifying app/page.tsx
+
+6. In Next.js, how can you create an API route?
+
+A. By creating files in the pages/api directory
+B. By defining routes in app/api.tsx
+C. By using the useRouter Hook
+D. By adding API endpoints in the components directory
+Answer: A - By creating files in the pages/api directory
+
+7. What is the URL for accessing an API route created in pages/api/hello.ts?
+
+A. http://localhost:3000/hello
+B. http://localhost:3000/api
+C. http://localhost:3000/api/hello
+D. http://localhost:3000/api/hello.ts
+Answer: C - http://localhost:3000/api/hello
+
+8. In Next.js, what is the purpose of the pages/api directory?
+A. To store custom React components
+B. To serve as an endpoint for API routes
+C. To hold CSS files for the project
+D. To contain deployment configurations
+Answer: B - To serve as an endpoint for API routes
+
+9. Where can you find more information on how to use Next.js features and APIs?
+A. Next.js Documentation
+B. React Documentation
+C. MDN Web Docs
+D. GitHub Issues
+Answer: A - Next.js Documentation
+
+10. Which platform is recommended for deploying a Next.js app?
+A. GitHub Pages
+B. Netlify
+C. Vercel
+D. AWS
+Answer: C - Vercel
+
+11. What happens when you modify the app/page.tsx file while the development server is running?
+A. The page auto-updates to show the new content
+B. You need to manually refresh the browser
+C. The server restarts automatically
+D. The changes do not appear until you restart the server
+Answer: A - The page auto-updates to show the new content
+
+12. Which GitHub resource is available for Next.js users to provide feedback and contribute?
+A. Next.js Wiki
+B. GitHub Repository for Next.js
+C. GitHub Discussions
+D. GitHub Gists
+Answer: B - GitHub Repository for Next.js
